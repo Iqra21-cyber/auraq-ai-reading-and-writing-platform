@@ -1,0 +1,170 @@
+{
+  "project_info": {
+    "project_number": "199654667948",
+    "project_id": "bulk-calculator",
+    "storage_bucket": "bulk-calculator.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:199654667948:android:1128fe19867ee2a9321109",
+        "android_client_info": {
+          "package_name": "com.example.auraq_admin"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "199654667948-2qke0er4e1ip65ti20ka7jo9bbukejp6.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.auraq_admin",
+            "certificate_hash": "34bae64731f413bfe5534bff89a94d8ded681649"
+          }
+        },
+        {
+          "client_id": "199654667948-3qqk7l7phjdb79h7ddikq3ttln8t1tqs.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA94gDj9izUZlTg9I7RTSeYDwYK_FMKn9A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "199654667948-3qqk7l7phjdb79h7ddikq3ttln8t1tqs.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "199654667948-jvbrd5gi2qlug4keeaktct66e1pn60vi.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.auraqBulkCalculator"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:199654667948:android:a9287ac902bd76f0321109",
+        "android_client_info": {
+          "package_name": "com.example.auraq_bulk_calculator"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "199654667948-nb05rudfbn2njoefdagetnrk7t3ld3eu.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.auraq_bulk_calculator",
+            "certificate_hash": "34bae64731f413bfe5534bff89a94d8ded681649"
+          }
+        },
+        {
+          "client_id": "199654667948-3qqk7l7phjdb79h7ddikq3ttln8t1tqs.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA94gDj9izUZlTg9I7RTSeYDwYK_FMKn9A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "199654667948-3qqk7l7phjdb79h7ddikq3ttln8t1tqs.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "199654667948-jvbrd5gi2qlug4keeaktct66e1pn60vi.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.auraqBulkCalculator"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:199654667948:android:8d70bf24938510b3321109",
+        "android_client_info": {
+          "package_name": "com.example.auraq_publications"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "199654667948-3qqk7l7phjdb79h7ddikq3ttln8t1tqs.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA94gDj9izUZlTg9I7RTSeYDwYK_FMKn9A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "199654667948-3qqk7l7phjdb79h7ddikq3ttln8t1tqs.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "199654667948-jvbrd5gi2qlug4keeaktct66e1pn60vi.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.auraqBulkCalculator"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:199654667948:android:a475c364e59a2010321109",
+        "android_client_info": {
+          "package_name": "com.example.auraq_publications_admin"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "199654667948-3qqk7l7phjdb79h7ddikq3ttln8t1tqs.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA94gDj9izUZlTg9I7RTSeYDwYK_FMKn9A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "199654667948-3qqk7l7phjdb79h7ddikq3ttln8t1tqs.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "199654667948-jvbrd5gi2qlug4keeaktct66e1pn60vi.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.auraqBulkCalculator"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
