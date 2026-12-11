@@ -1,11 +1,16 @@
 name: Build APK
 
 on:
+  push:
+    branches: [ main ]
   workflow_dispatch:
 
 jobs:
   build:
-    runs-on: auraq_publications
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: auraq_publications
     steps:
       - uses: actions/checkout@v4
 
@@ -18,6 +23,7 @@ jobs:
         with:
           flutter-version: '3.32.x'
           channel: stable
+          cache: true
 
       - run: flutter pub get
 
