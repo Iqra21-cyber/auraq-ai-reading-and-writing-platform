@@ -27,6 +27,13 @@ jobs:
 
       - run: flutter pub get
 
+      - name: Restore key_constants.dart from GitHub Secret
+        env:
+          KEY_CONSTANTS_DART: ${{ secrets.KEY_CONSTANTS_DART }}
+        run: |
+          mkdir -p lib/key_constants
+          printf '%s' "$KEY_CONSTANTS_DART" > lib/key_constants/key_constants.dart
+
       - run: flutter build apk --release
 
       - uses: actions/upload-artifact@v4
